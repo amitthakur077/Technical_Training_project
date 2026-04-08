@@ -1,0 +1,8 @@
+Books Education 1200
+Medicine Health 400
+Electricity bills 300
+Coffee Food 80
+Laptop Electronics 55000
+Shirt Clothing 700
+Fuel Travel 200
+Pizza Food 250
